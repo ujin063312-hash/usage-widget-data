@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T10:41:59+00:00",
+  "updated": "2026-12-13T11:12:00+00:00",
   "pickle": {
     "five": null,
     "week": 10,
@@ -9,15 +9,12 @@
     "error": null
   },
   "claude": {
-    "five": 7.0,
-    "week": 88.0,
-    "center": 88.0,
-    "detail": "5시간 7% · 주간 88%",
-    "resets": {
-      "five": "2026-12-13T12:49:59.880952+00:00",
-      "week": "2026-12-14T22:59:59.880973+00:00"
-    },
-    "error": null
+    "five": null,
+    "week": null,
+    "center": null,
+    "detail": "로그인 필요",
+    "resets": {},
+    "error": "claude: HTTP Error 401: Unauthorized"
   },
   "gemini": {
     "five": null,
