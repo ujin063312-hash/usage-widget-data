@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T03:12:00+00:00",
+  "updated": "2026-12-13T03:26:47+00:00",
   "pickle": {
     "five": null,
     "week": 9,
@@ -9,22 +9,25 @@
     "error": null
   },
   "claude": {
-    "five": 5.0,
+    "five": 6.0,
     "week": 84.0,
     "center": 84.0,
-    "detail": "5시간 5% · 주간 84%",
+    "detail": "5시간 6% · 주간 84%",
     "resets": {
-      "five": "2026-12-13T07:50:00.666712+00:00",
-      "week": "2026-12-14T23:00:00.666732+00:00"
+      "five": "2026-12-13T07:50:00.699657+00:00",
+      "week": "2026-12-14T23:00:00.699675+00:00"
     },
     "error": null
   },
   "gemini": {
-    "five": null,
-    "week": null,
-    "center": null,
-    "detail": "조회 실패",
-    "resets": {},
-    "error": "gemini: [WinError 2] 지정된 파일을 찾을 수 없습니다"
+    "five": 0,
+    "week": 18,
+    "center": 18,
+    "detail": "5시간 0% · 주간 18%",
+    "resets": {
+      "five": "2026-12-13T08:26:53Z",
+      "week": "2026-12-16T13:18:35Z"
+    },
+    "error": null
   }
 }
